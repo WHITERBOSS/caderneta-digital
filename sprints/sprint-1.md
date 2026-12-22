@@ -1,137 +1,166 @@
-# Sprint 1
+# Sprint 1 — Planeamento e definição da base do projecto
 
 **Projecto:** Caderneta Digital do Coordenador de Turno  
+**Unidade curricular:** Engenharia de Software I  
+**Instituição:** ISPTEC  
 **Período:** 20 a 23 de Dezembro de 2026  
 **Equipa:** Sabino Gaspar e Orlando Cumandala
 
-## 1. Sprint Planning — 20/12/2026
+---
 
-No dia 20 de Dezembro de 2026, a equipa realizou a reunião de Sprint Planning, com o objectivo de organizar o trabalho, estabelecer as responsabilidades dos membros, seleccionar as actividades prioritárias e preparar a execução da primeira Sprint.
-
-### 1.1. Participantes
-
-- Sabino Gaspar
-- Orlando Cumandala
-
-### 1.2. Definição das responsabilidades da equipa
-
-Durante a reunião, foram estabelecidas as seguintes responsabilidades:
-
-| Membro | Responsabilidade | Actividades |
-|---|---|---|
-| Sabino Gaspar | Product Owner e Developer | Gerir e priorizar o Product Backlog, esclarecer requisitos e participar no desenvolvimento. |
-| Orlando Cumandala | Scrum Master e Developer | Facilitar a aplicação do Scrum, apoiar a equipa e participar no desenvolvimento. |
-
-Ficou acordado que ambos os membros também assumiriam responsabilidades de Developers, colaborando na construção do produto.
-
-### 1.3. Organização do trabalho
-
-A equipa decidiu utilizar o GitHub como plataforma de gestão e acompanhamento do projecto.
-
-Foram criadas Issues para organizar as actividades necessárias ao desenvolvimento e à documentação do sistema.
-
-Também foi definido o uso do GitHub Projects como quadro Kanban, permitindo acompanhar o estado das tarefas ao longo do projecto.
-
-### 1.4. Distribuição das actividades
-
-A equipa estabeleceu a seguinte distribuição inicial:
-
-| Actividade | Responsável |
-|---|---|
-| Actores e perfis | Sabino Gaspar |
-| Requisitos do sistema | Sabino Gaspar |
-| Histórias de utilizador | Sabino Gaspar |
-| Documentação do processo (`processo.md`) | Orlando Cumandala |
-| Diagrama de casos de uso | Orlando Cumandala |
-| Modelo inicial de dados | Orlando Cumandala |
-
-### 1.5. Objectivo da Sprint
+## 1. Objectivo da Sprint (Sprint Goal)
 
 Estabelecer a base inicial do projecto através da identificação dos actores e respectivos perfis de acesso, bem como da aplicação dos valores do Manifesto Ágil ao processo de trabalho da equipa.
 
-### 1.6. Issues seleccionadas
+## 2. Composição e responsabilidades da equipa
 
-Foram seleccionadas as seguintes Issues para a Sprint 1:
-
-| Issue | Descrição | Responsável |
+| Membro | Papel | Responsabilidades |
 |---|---|---|
-| #4 | Identificar os actores e definir os perfis de acesso do sistema | Sabino Gaspar |
-| #3 | Documentar os valores do Manifesto Ágil | Sabino Gaspar |
+| Sabino Gaspar | Product Owner e Developer | Definição das necessidades do produto, identificação dos actores e perfis de acesso, documentação dos requisitos e desenvolvimento. |
+| Orlando Cumandala | Scrum Master e Developer | Apoio à organização do trabalho, acompanhamento do processo Scrum, elaboração da documentação e desenvolvimento. |
 
-### 1.7. Plano de trabalho
+Os dois membros participam nas actividades de desenvolvimento e colaboram na execução das tarefas da Sprint.
 
-- Desenvolver a documentação dos actores e dos respectivos perfis de acesso.
-- Identificar as necessidades e permissões associadas a cada perfil.
-- Documentar os quatro valores do Manifesto Ágil e a sua aplicação ao projecto.
-- Acompanhar o progresso através do GitHub Projects.
-- Registar o trabalho realizado e submeter as alterações através de Pull Requests, respeitando o processo de revisão definido pela equipa.
+## 3. Issues seleccionadas para a Sprint
 
-## 2. Daily Scrum
+| Issue | Descrição | Responsável | Estado |
+|---|---|---|---|
+| #4 | Identificar os actores e definir os perfis de acesso do sistema | Sabino Gaspar | Em andamento |
+| #3 | Documentar os valores do Manifesto Ágil | Sabino Gaspar | Em andamento |
 
-### 20/12/2026
+As tarefas foram seleccionadas e organizadas no GitHub Projects, de acordo com o objectivo definido para a Sprint.
+
+## 4. Sprint Planning — 20/12/2026
 
 **Participantes:** Sabino Gaspar e Orlando Cumandala.
 
-Durante o Daily Scrum, a equipa acompanhou o estado inicial do trabalho e confirmou as actividades organizadas durante o planeamento.
+No primeiro dia da Sprint, a equipa realizou a reunião de planeamento (Sprint Planning), durante a qual foram discutidos os objectivos da Sprint, as actividades a desenvolver e a distribuição das responsabilidades.
 
-**O que foi realizado:**
-- Foram criadas as Issues necessárias para organizar as actividades do projecto.
-- Foram definidas as responsabilidades dos membros da equipa.
-- Foram seleccionadas duas Issues para a primeira Sprint.
-- Foi organizada a distribuição inicial do trabalho.
-- Foi realizada a revisão da Pull Request #2, referente à actualização do README.md, que foi integrada na branch `main`.
+Durante a reunião, foram realizadas as seguintes actividades:
 
-**O que será feito a seguir:**
-- Sabino irá iniciar as actividades relacionadas com os actores e perfis de acesso.
-- Sabino irá trabalhar na documentação dos valores do Manifesto Ágil.
-- Orlando irá acompanhar a organização do processo de trabalho e apoiar a aplicação do Scrum.
+- Definição dos papéis dos membros da equipa.
+- Confirmação de que Sabino Gaspar assumiria as funções de Product Owner e Developer.
+- Confirmação de que Orlando Cumandala assumiria as funções de Scrum Master e Developer.
+- Criação e organização das Issues no GitHub.
+- Selecção das Issues #4 e #3 para a Sprint 1.
+- Distribuição das responsabilidades entre os membros.
+- Definição do GitHub Projects como ferramenta de acompanhamento das tarefas.
 
-**Impedimentos identificados:**
+**Distribuição inicial do trabalho:**
 
-Não foram identificados impedimentos durante esta reunião.
+- Sabino Gaspar: identificação dos actores e perfis de acesso, requisitos e histórias de utilizador.
+- Orlando Cumandala: actualização do ficheiro `processo.md`, elaboração do diagrama de casos de uso e modelo inicial de dados.
 
-## 3. Daily Scrum
+**Resultado:** A equipa estabeleceu o objectivo da Sprint, organizou as tarefas e definiu as responsabilidades de cada membro.
 
-### 21/12/2026
+### Daily Scrum — 20/12/2026
 
-A preencher após a reunião.
+**Participantes:** Sabino Gaspar e Orlando Cumandala.
 
-### 22/12/2026
+A equipa realizou a reunião diária para acompanhar a organização inicial da Sprint.
 
-A preencher após a reunião.
+**Actividades realizadas:**
+- Criação das Issues necessárias ao acompanhamento do trabalho.
+- Definição das responsabilidades dos membros.
+- Selecção das Issues #4 e #3 para a Sprint 1.
+- Organização das tarefas no GitHub Projects.
 
-### 23/12/2026
+**Próximas actividades:**
+- Iniciar a execução das Issues seleccionadas.
+- Dar continuidade à documentação do projecto.
+- Acompanhar o progresso das tarefas no quadro de trabalho.
 
-A preencher após a reunião.
+## 5. Acompanhamento diário da Sprint
 
-## 4. Sprint Review — 23/12/2026
+### Daily Scrum — 21/12/2026
 
-A preencher no final da Sprint, com os resultados apresentados e o feedback recebido.
+**Participantes:** Sabino Gaspar e Orlando Cumandala.
 
-## 5. Sprint Retrospective — 23/12/2026
+A equipa realizou a reunião diária para acompanhar o desenvolvimento das actividades da Sprint 1.
 
-A preencher no final da Sprint, identificando os aspectos positivos, dificuldades e melhorias para a próxima Sprint.
+Durante este dia, Sabino Gaspar realizou a revisão dos Pull Requests submetidos por Orlando Cumandala, relacionados com a documentação e a organização do projecto.
 
-## 6. Contribuições dos membros
+**Actividades realizadas:**
+- Realização da reunião diária da equipa.
+- Revisão dos Pull Requests submetidos por Orlando Cumandala.
+- Análise das alterações efectuadas na documentação do projecto, no diagrama de casos de uso e no planeamento da Sprint.
+- Integração dos Pull Requests revistos na branch `main`.
 
-A preencher com as contribuições efectivamente realizadas durante a Sprint.
+**Próximas actividades:**
+- Continuar a trabalhar nas Issues #4 e #3.
+- Dar continuidade à documentação dos actores, perfis de acesso e valores do Manifesto Ágil.
+- Acompanhar as alterações e contribuições dos membros da equipa.
 
-## 7. Revisões de Pull Requests
+**Nota de registo:** Esta reunião aconteceu no dia 21/12/2026, mas o seu registo documental foi efectuado no dia 22/12/2026.
 
-Durante o dia 20 de Dezembro de 2026, foi realizada a revisão da seguinte Pull Request:
+### Daily Scrum — 22/12/2026
+
+**Participantes:** Sabino Gaspar e Orlando Cumandala.
+
+A equipa realizou o acompanhamento das actividades em curso na Sprint 1.
+
+**Actividades em andamento:**
+- Continuação do trabalho na Issue #4 — Identificar os actores e definir os perfis de acesso do sistema.
+- Continuação do trabalho na Issue #3 — Documentar os valores do Manifesto Ágil.
+
+**Próximas actividades:**
+- Dar continuidade à elaboração dos documentos correspondentes às Issues seleccionadas.
+- Verificar se os resultados produzidos correspondem aos objectivos definidos.
+- Actualizar o estado das Issues no GitHub Projects à medida que o trabalho avançar.
+
+## 6. Revisão de Pull Requests
+
+Durante a Sprint 1, Sabino Gaspar participou na revisão de Pull Requests submetidos por Orlando Cumandala.
 
 | Pull Request | Descrição | Revisor | Estado |
 |---|---|---|---|
-| #2 — Update README.md | Actualização do ficheiro README.md | Sabino Gaspar | Integrada (Merged) |
+| #2 | Update README.md | Sabino Gaspar | Merged |
+| #11 | Create initial sprint planning document | Sabino Gaspar | Merged |
+| #14 | Diagrama de casos de uso | Sabino Gaspar | Merged |
+| #15 | Actualização do processo.md | Sabino Gaspar | Merged |
 
-Esta actividade permitiu aplicar o processo de revisão de código e documentação, promovendo a colaboração entre os membros da equipa e a qualidade dos artefactos do projecto.
+As revisões permitiram acompanhar as alterações submetidas, analisar o trabalho realizado e contribuir para a qualidade da documentação e organização do projecto.
 
-## 8. Métricas do fluxo de trabalho
+## 7. Revisão da Sprint (Sprint Review)
 
-A preencher com os dados reais das Issues e Pull Requests no final da Sprint.
+*A preencher no dia 23/12/2026, após a realização da Sprint Review.*
 
-## 9. Encerramento da Sprint
+Nesta secção serão apresentados os resultados alcançados durante a Sprint 1, as Issues concluídas, o trabalho demonstrável e o feedback recebido.
 
-**Git tag:** `sprint-1`
+## 8. Retrospectiva da Sprint (Sprint Retrospective)
 
-A preencher após a conclusão da Sprint.
+*A preencher no dia 23/12/2026, após a realização da Sprint Retrospective.*
+
+Nesta secção serão registados os aspectos positivos, as dificuldades encontradas e as melhorias que a equipa pretende implementar na Sprint seguinte.
+
+## 9. Contribuições dos membros
+
+| Membro | Contribuições registadas |
+|---|---|
+| Sabino Gaspar | Participação no planeamento da Sprint, definição das responsabilidades, trabalho nas Issues #4 e #3 e revisão dos Pull Requests #2, #11, #14 e #15. |
+| Orlando Cumandala | Participação no planeamento da Sprint e submissão de Pull Requests relacionados com o README, planeamento da Sprint, diagrama de casos de uso e ficheiro `processo.md`. |
+
+## 10. Métricas de acompanhamento
+
+As métricas finais serão registadas no encerramento da Sprint, com base nos dados reais do GitHub Projects e no histórico de Issues e Pull Requests.
+
+| Métrica | Resultado |
+|---|---|
+| Issues seleccionadas | 2 |
+| Issues concluídas | A actualizar no encerramento |
+| Issues não concluídas | A actualizar no encerramento |
+| Pull Requests revistos por Sabino | 4 |
+| Pull Requests integrados (Merged) | 4 |
+
+## 11. Encerramento da Sprint e Git Tag
+
+**Data prevista para encerramento:** 23/12/2026.
+
+No final da Sprint, após a conclusão da Sprint Review e da Sprint Retrospective, será criada a tag `sprint-1` para identificar a versão do projecto correspondente ao encerramento desta Sprint.
+
+**Git Tag:** `sprint-1` — A criar no encerramento da Sprint.
+
+---
+
+**Estado do registo:** Em actualização.  
+**Última actualização documental:** 22/12/2026.
