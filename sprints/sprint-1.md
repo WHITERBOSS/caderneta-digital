@@ -25,8 +25,8 @@ Os dois membros participam nas actividades de desenvolvimento e colaboram na exe
 
 | Issue | Descrição | Responsável | Estado |
 |---|---|---|---|
-| #4 | Identificar os actores e definir os perfis de acesso do sistema | Sabino Gaspar | Em andamento |
-| #3 | Documentar os valores do Manifesto Ágil | Sabino Gaspar | Em andamento |
+| #4 | Identificar os actores e definir os perfis de acesso do sistema | Sabino Gaspar | Trabalho terminado a 23/12; integração pendente a 24/12 |
+| #3 | Documentar os valores do Manifesto Ágil | Sabino Gaspar | Trabalho terminado a 23/12; integração pendente a 24/12 |
 
 As tarefas foram seleccionadas e organizadas no GitHub Projects, de acordo com o objectivo definido para a Sprint.
 
@@ -108,6 +108,12 @@ A equipa realizou o acompanhamento das actividades em curso na Sprint 1.
 - Verificar se os resultados produzidos correspondem aos objectivos definidos.
 - Actualizar o estado das Issues no GitHub Projects à medida que o trabalho avançar.
 
+### Daily Scrum — 23/12/2026
+
+**Registado a 24/12/2026, por atraso dos membros.** A equipa terminou as actividades das issues #3 e #4.
+
+---
+
 ## 6. Revisão de Pull Requests
 
 Durante a Sprint 1, Sabino Gaspar participou na revisão de Pull Requests submetidos por Orlando Cumandala.
@@ -121,17 +127,23 @@ Durante a Sprint 1, Sabino Gaspar participou na revisão de Pull Requests submet
 
 As revisões permitiram acompanhar as alterações submetidas, analisar o trabalho realizado e contribuir para a qualidade da documentação e organização do projecto.
 
-## 7. Revisão da Sprint (Sprint Review)
+## 7. Revisão da Sprint
 
-*A preencher no dia 23/12/2026, após a realização da Sprint Review.*
+> Balanço registado em 24/12/2026, depois do fim da sprint.
 
-Nesta secção serão apresentados os resultados alcançados durante a Sprint 1, as Issues concluídas, o trabalho demonstrável e o feedback recebido.
+- **Trabalho integrado na `main`:** Pull Requests #2, #11, #14 e #15 (README, planeamento da sprint, diagrama de casos de uso e `processo.md`).
+- **Versão a funcionar:** não houve; a sprint foi de análise e organização.
+- **Demonstração ao coordenador de turno e feedback:** sem registo.
+- **Issues #3 e #4:** actividades terminadas a 23/12. Registo, revisão e integração ficaram para 24/12, depois do fim da sprint; pela Definição de Pronto, não contam como concluídas dentro da sprint.
 
-## 8. Retrospectiva da Sprint (Sprint Retrospective)
+## 8. Retrospectiva da Sprint
 
-*A preencher no dia 23/12/2026, após a realização da Sprint Retrospective.*
+> Registada em 24/12/2026, depois do fim da sprint.
 
-Nesta secção serão registados os aspectos positivos, as dificuldades encontradas e as melhorias que a equipa pretende implementar na Sprint seguinte.
+- **O que correu bem:** os Pull Requests do Orlando foram revistos antes de integrados.
+- **O que não correu bem:** as actividades das issues #3 e #4 terminaram a 23/12, mas o registo atrasou-se para 24/12.
+- **Melhorias para a Sprint 2:** registar cada evento no próprio dia, actualizar o quadro e deixar comentários concretos nas revisões.
+- **Desafio a vigiar:** quadro Kanban actualizado.
 
 ## 9. Contribuições dos membros
 
@@ -142,25 +154,19 @@ Nesta secção serão registados os aspectos positivos, as dificuldades encontra
 
 ## 10. Métricas de acompanhamento
 
-As métricas finais serão registadas no encerramento da Sprint, com base nos dados reais do GitHub Projects e no histórico de Issues e Pull Requests.
-
 | Métrica | Resultado |
 |---|---|
-| Issues seleccionadas | 2 |
-| Issues concluídas | A actualizar no encerramento |
-| Issues não concluídas | A actualizar no encerramento |
-| Pull Requests revistos por Sabino | 4 |
-| Pull Requests integrados (Merged) | 4 |
+| Issues seleccionadas | 2 (#3 e #4) |
+| Débito até 23/12 (pela Definição de Pronto) | 0 |
+| WIP das issues seleccionadas | 2 |
+| Idade do item mais antigo em curso | [dias desde que o cartão passou a «Em curso»] |
+| Tempo de ciclo | Não aplicável até 23/12: as issues seleccionadas ainda não estavam integradas |
+| Pull Requests revistos por Sabino / integrados | 4 / 4 |
 
-## 11. Encerramento da Sprint e Git Tag
+## 11. Encerramento da Sprint
 
-**Data prevista para encerramento:** 23/12/2026.
+Sprint encerrada a 23/12/2026; registo de fecho feito a 24/12/2026.
 
-No final da Sprint, após a conclusão da Sprint Review e da Sprint Retrospective, será criada a tag `sprint-1` para identificar a versão do projecto correspondente ao encerramento desta Sprint.
+**Git tag:** `sprint-1`, no último commit até 23/12.
 
-**Git Tag:** `sprint-1` — A criar no encerramento da Sprint.
-
----
-
-**Estado do registo:** Em actualização.  
-**Última actualização documental:** 22/12/2026.
+**Uso de IA:** o assistente Claude (Anthropic) apoiou a redacção deste fecho.
