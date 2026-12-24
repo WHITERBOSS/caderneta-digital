@@ -25,7 +25,7 @@ Definir os requisitos, as histórias de utilizador com critérios de aceitação
 |---|---|---|---|
 | #3 | Documentar os valores do Manifesto Ágil (terminada a 23/12; falta integrar) | Sabino Gaspar | Por integrar |
 | #4 | Identificar os actores e definir os perfis de acesso (terminada a 23/12; falta integrar) | Sabino Gaspar | Por integrar |
-| #5 | Requisitos funcionais e não funcionais | Sabino Gaspar | Por iniciar |
+| #5 | Requisitos funcionais e não funcionais | Sabino Gaspar | Em andamento; falta a revisão |
 | #7 | Histórias de utilizador e critérios de aceitação | Sabino Gaspar | Por iniciar |
 | #16 | Modelo inicial de dados | Orlando Cumandala | Em andamento |
 
@@ -41,9 +41,9 @@ Definir os requisitos, as histórias de utilizador com critérios de aceitação
 ### Daily Scrum — 24/12/2026
 
 **Sabino Gaspar**
-- **Fiz:** preparei o registo de fecho da Sprint 1.
-- **Vou fazer:** submeter os Pull Requests das issues #3 e #4 e iniciar a #5.
-- **Impedimentos:** registos da Sprint 1 em atraso.
+- **Fiz:** preparei o registo de fecho da Sprint 1 e a primeira versão dos requisitos funcionais e não funcionais (#5), com apoio de IA.
+- **Vou fazer:** submeter os Pull Requests das issues #3, #4 e #5.
+- **Impedimentos:** registos da Sprint 1 em atraso; demora nas revisões dos Pull Requests pelo Orlando.
 
 **Orlando Cumandala**
 - **Fiz:** [a indicar pelo Orlando]
